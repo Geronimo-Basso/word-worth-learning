@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Is this word worth learning?</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231c1712'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Georgia' font-size='16' fill='%23f4efe6'%3EW%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <main class="sheet">
+    <p class="kicker">C1 / C2 · English frequency check</p>
+    <h1>Is this word worth learning?</h1>
+    <p class="lede">Type one English word and press Enter. The page lowercases it, finds the base form, and checks how often that word actually appears.</p>
+
+    <form id="lookup-form" autocomplete="off">
+      <label for="word">English word</label>
+      <div class="entry">
+        <input id="word" name="word" type="text" maxlength="80" spellcheck="false" autocapitalize="off" enterkeyhint="search" placeholder="shoes" required>
+        <button type="submit" id="submit">Check</button>
+      </div>
+      <p class="hint" id="hint">Press Enter. Try shoes, house, or perambulate.</p>
+    </form>
+
+    <p class="message" id="message" role="status" hidden></p>
+
+    <section id="result" class="result" hidden aria-live="polite"></section>
+
+    <section class="guide" id="guide" aria-label="How to read the result">
+      <h2>How to read a result</h2>
+      <div id="guide-body">
+        <p>Loading the scale and the category key…</p>
+      </div>
+    </section>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>
